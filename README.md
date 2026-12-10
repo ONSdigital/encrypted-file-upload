@@ -1,5 +1,11 @@
 # Encrypted HTTP Multipart Upload
 
+---
+
+:warning: This repository was archived in December 2026 and is no longer in development. :warning:
+
+---
+
 Implementations of [Commons Fileupload](https://github.com/apache/commons-fileupload) 
 [`FileItemFactory`](https://github.com/apache/commons-fileupload/blob/master/src/main/java/org/apache/commons/fileupload/FileItemFactory.java)
 and [`FileItem`](https://github.com/apache/commons-fileupload/blob/master/src/main/java/org/apache/commons/fileupload/FileItem.java) 
